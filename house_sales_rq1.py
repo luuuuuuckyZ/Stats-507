@@ -196,7 +196,7 @@ if __name__ == "__main__":
     n_test = len(primary_y)
     bootstrap_delta = []
 
-    for _ in range(1000):。
+    for _ in range(1000):
         idx = rng.integers(0, n_test, size=n_test)
         labels = primary_y[idx]
 
